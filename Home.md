@@ -12,17 +12,22 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 ## Machine Learning:
 - Sehr guter Blog
 http://colah.github.io/
-- Bsp.: LSTMs
+- LSTMs
   - http://colah.github.io/posts/2015-08-Understanding-LSTMs/
-- Viele Beispiele in Python, die man direkt selber ausprobieren kann:
+- [Blog: i am trask](http://iamtrask.github.io/)
+  - [Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
+  - [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)
+- Python Beispiele:
   - https://machinelearningmastery.com/
-  - Bsp.:
-    https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/
+  - [How to Use the TimeDistributed Layer for Long Short-Term Memory Networks in Python](https://machinelearningmastery.com/timedistributed-layer-for-long-short-term-memory-networks-in-python/)
+  - [Develop Your First Neural Network in Python With Keras Step-By-Step](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/)
   - [LSTM for EMINEM lyrics](https://www.youtube.com/watch?v=9zhrxE5PQgY)
 - Magnus Pedersen
   - https://github.com/Hvass-Labs/TensorFlow-Tutorials
   - [TensorFlow Tutorials](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ)
   - [Bsp.: Wettervorhersage](https://www.youtube.com/watch?v=6f67zrH-_IE)
+- State Space
+  - Paper: [Neural Network Identification of Non Linear Systems Using State Space Techniques.](https://pdfs.semanticscholar.org/6dc9/8b612b726d77e38c16c45a1c007de001fa93.pdf)
 - Bücher
   - http://www.deeplearningbook.org
   - Bishop [Pattern Recognition And Machine Learning - Springer  2006](http://users.isr.ist.utl.pt/~wurmd/Livros/school/Bishop%20-%20Pattern%20Recognition%20And%20Machine%20Learning%20-%20Springer%20%202006.pdf)
