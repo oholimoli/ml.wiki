@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 
 ## Machine Learning:
-- Sehr gutter Blog
+- Sehr guter Blog
 http://colah.github.io/
 - Bsp.: LSTMs
   - http://colah.github.io/posts/2015-08-Understanding-LSTMs/
@@ -18,6 +18,7 @@ http://colah.github.io/
   - https://machinelearningmastery.com/
   - Bsp.:
     https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/
+  - [LSTM for EMINEM lyrics](https://www.youtube.com/watch?v=9zhrxE5PQgY)
 - Magnus Pedersen
   - https://github.com/Hvass-Labs/TensorFlow-Tutorials
   - [TensorFlow Tutorials](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ)
