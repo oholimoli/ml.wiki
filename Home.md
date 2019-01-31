@@ -1,6 +1,6 @@
-# ml
+# ML
 
-Python:
+## Python:
 - Winpython (Portable Python Version mit allen Packages, die man so braucht inkl. tensorflow)
 https://winpython.github.io/
 - Python Version, die ich aktuell einsetze:
@@ -9,7 +9,7 @@ https://sourceforge.net/projects/winpython/files/WinPython_3.7/3.7.1.0/
 https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 
-Machine Learning:
+## Machine Learning:
 - Sehr gutter Blog
 http://colah.github.io/
 - Bsp.: LSTMs
@@ -27,6 +27,10 @@ http://colah.github.io/
   - Bishop [Pattern Recognition And Machine Learning - Springer  2006](http://users.isr.ist.utl.pt/~wurmd/Livros/school/Bishop%20-%20Pattern%20Recognition%20And%20Machine%20Learning%20-%20Springer%20%202006.pdf)
 - Uni-Kurse
   - http://rail.eecs.berkeley.edu/deeprlcourse/
+
+## Embedded ML
+- community.arm.com/processors/b/blog/posts
+  - [How to Achieve High-Accuracy Keyword Spotting on Cortex-M Processors](https://community.arm.com/processors/b/blog/posts/high-accuracy-keyword-spotting-on-cortex-m-processors?utm_source=keil_com)
 
 
 
