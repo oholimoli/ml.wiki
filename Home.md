@@ -8,6 +8,8 @@ https://sourceforge.net/projects/winpython/files/WinPython_3.7/3.7.1.0/
 - Learn Python in one Video (ca. 45min):
 https://www.youtube.com/watch?v=N4mEzFDjqtA
 
+## ML Grundlagen
+- [15 Statistical Hypothesis Tests in Python (Cheat Sheet)](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
 
 ## Machine Learning:
 - Sehr guter Blog
