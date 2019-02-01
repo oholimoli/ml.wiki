@@ -12,11 +12,11 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 - [15 Statistical Hypothesis Tests in Python (Cheat Sheet)](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
 
 ## Machine Learning:
-- Sehr guter Blog
-http://colah.github.io/
+- Blogs:
+  - http://colah.github.io/
+  - [Blog: i am trask](http://iamtrask.github.io/)
 - LSTMs
   - http://colah.github.io/posts/2015-08-Understanding-LSTMs/
-- [Blog: i am trask](http://iamtrask.github.io/)
   - [Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
   - [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)
 - Python Beispiele:
