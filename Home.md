@@ -27,6 +27,8 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
   - https://github.com/Hvass-Labs/TensorFlow-Tutorials
   - [TensorFlow Tutorials](https://www.youtube.com/playlist?list=PL9Hr9sNUjfsmEu1ZniY0XpHSzl5uihcXZ)
   - [Bsp.: Wettervorhersage](https://www.youtube.com/watch?v=6f67zrH-_IE)
+- Microsoft:
+  - (Artificial-Intelligence)[https://www.microsoft.com/en-us/research/research-area/]
 - Paper: 
   - [Neural Network Identification of Non Linear Systems Using State Space Techniques.](https://pdfs.semanticscholar.org/6dc9/8b612b726d77e38c16c45a1c007de001fa93.pdf)
   - [Recurrent Neural Networks and Related Models](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ASR_DHM_chapter13_RNN.pdf)
