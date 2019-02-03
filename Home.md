@@ -40,7 +40,7 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 ## Tensorflow
 - [Visualizing your model using TensorBoard](https://towardsdatascience.com/visualizing-your-model-using-tensorboard-796ebb73e98d)
-
+- [Hands-on TensorBoard](https://www.youtube.com/watch?v=eBbEDRsCmv4)
 ## Embedded ML
 - community.arm.com/processors/b/blog/posts
   - [How to Achieve High-Accuracy Keyword Spotting on Cortex-M Processors](https://community.arm.com/processors/b/blog/posts/high-accuracy-keyword-spotting-on-cortex-m-processors?utm_source=keil_com)
