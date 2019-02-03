@@ -50,3 +50,5 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 ## Anwendungen
 - [How to use news articles to predict BTC price changes](https://towardsdatascience.com/how-to-use-news-articles-to-predict-btc-price-changes-c37e305a97f)
+  - [Maschinelles Lernen von Google: Schlüssel zur Gewinnung von Informationen aus unstrukturiertem Text
+](https://cloud.google.com/natural-language/)
