@@ -38,6 +38,8 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 - Uni-Kurse
   - http://rail.eecs.berkeley.edu/deeprlcourse/
 
+[Ordinary Differential Equations](https://github.com/llSourcell/Neural_Differential_Equations/)
+
 ## Tensorflow
 - Udemy: 
   - [Complete Guide to TensorFlow for Deep Learning with Python](https://www.udemy.com/complete-guide-to-tensorflow-for-deep-learning-with-python/?ranMID=39197&ranEAID=JVFxdTr9V80&ranSiteID=JVFxdTr9V80-e0UQ7T4WOH8RugXaR_bTsA&LSNPUBID=JVFxdTr9V80)
