@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 ## Tensorflow
 - Udemy: 
   - [Complete Guide to TensorFlow for Deep Learning with Python](https://www.udemy.com/complete-guide-to-tensorflow-for-deep-learning-with-python/?ranMID=39197&ranEAID=JVFxdTr9V80&ranSiteID=JVFxdTr9V80-e0UQ7T4WOH8RugXaR_bTsA&LSNPUBID=JVFxdTr9V80)
-  - (https://www.udemy.com/deeplearning/)[Deep Learning A-Z™: Hands-On Artificial Neural Networks]()
+  - [Deep Learning A-Z™: Hands-On Artificial Neural Networks](https://www.udemy.com/deeplearning/)
 - [Visualizing your model using TensorBoard](https://towardsdatascience.com/visualizing-your-model-using-tensorboard-796ebb73e98d)
 - [Hands-on TensorBoard](https://www.youtube.com/watch?v=eBbEDRsCmv4)
 
