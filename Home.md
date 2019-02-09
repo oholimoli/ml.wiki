@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
   - [Blog: i am trask](http://iamtrask.github.io/)
     - [Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
     - [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)
+- GANs:
+  - https://github.com/soumith/ganhacks
 - Python Beispiele:
   - https://machinelearningmastery.com/
   - [How to Use the TimeDistributed Layer for Long Short-Term Memory Networks in Python](https://machinelearningmastery.com/timedistributed-layer-for-long-short-term-memory-networks-in-python/)
