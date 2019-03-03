@@ -56,7 +56,7 @@ https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equati
 - community.arm.com/processors/b/blog/posts
   - [How to Achieve High-Accuracy Keyword Spotting on Cortex-M Processors](https://community.arm.com/processors/b/blog/posts/high-accuracy-keyword-spotting-on-cortex-m-processors?utm_source=keil_com)
 - [How to run deep learning model on microcontroller with CMSIS-NN (Part 1)](https://www.dlology.com/blog/how-to-run-deep-learning-model-on-microcontroller-with-cmsis-nn/)
-- 
+- [Parse a Simple Keras Model into ARM CMSIS NN Software Library Functions](https://github.com/InES-HPMM/k2arm)
 
 ## Anwendungen
 - [How to use news articles to predict BTC price changes](https://towardsdatascience.com/how-to-use-news-articles-to-predict-btc-price-changes-c37e305a97f)
