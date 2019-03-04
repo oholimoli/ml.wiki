@@ -18,8 +18,9 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
   - [Blog: i am trask](http://iamtrask.github.io/)
     - [Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/)
     - [A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)](http://iamtrask.github.io/2015/07/27/python-network-part2/)
-LSTM https://youtu.be/iMIWee_PXl8
-LSTm https://youtu.be/S0XFd0VMFss
+- Semicolon
+ - LSTM [Implementation](https://youtu.be/iMIWee_PXl8)
+ - LSTM https://youtu.be/S0XFd0VMFss
 - GANs:
   - https://github.com/soumith/ganhacks
 - Python Beispiele:
