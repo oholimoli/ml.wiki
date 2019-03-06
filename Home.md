@@ -10,6 +10,7 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 ## ML Grundlagen
 - [15 Statistical Hypothesis Tests in Python (Cheat Sheet)](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
+- [loss functions](https://youtu.be/IVVVjBSk9N0)
 
 ## Machine Learning:
 - Blogs:
