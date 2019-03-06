@@ -53,7 +53,7 @@ https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equati
   - [Deep Learning A-Z™: Hands-On Artificial Neural Networks](https://www.udemy.com/deeplearning/)
 - [Visualizing your model using TensorBoard](https://towardsdatascience.com/visualizing-your-model-using-tensorboard-796ebb73e98d)
 - [Hands-on TensorBoard](https://www.youtube.com/watch?v=eBbEDRsCmv4)
-
+- [Deploy Keras Model to web with Flask](https://youtu.be/f6Bf3gl4hWY)
 ## Embedded ML
 - community.arm.com/processors/b/blog/posts
   - [How to Achieve High-Accuracy Keyword Spotting on Cortex-M Processors](https://community.arm.com/processors/b/blog/posts/high-accuracy-keyword-spotting-on-cortex-m-processors?utm_source=keil_com)
