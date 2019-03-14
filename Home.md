@@ -63,6 +63,9 @@ https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equati
 - [How to run deep learning model on microcontroller with CMSIS-NN (Part 1)](https://www.dlology.com/blog/how-to-run-deep-learning-model-on-microcontroller-with-cmsis-nn/)
 - [Parse a Simple Keras Model into ARM CMSIS NN Software Library Functions](https://github.com/InES-HPMM/k2arm)
 - [ARM ML-examples](https://github.com/ARM-software/ML-examples)
+- [ST: Getting started with X-CUBE-AI Expansion Package for Artificial Intelligence (AI) - dm00570145](https://www.st.com/resource/en/user_manual/dm00570145.pdf)
+
+
 
 ## Anwendungen
 - [How to use news articles to predict BTC price changes](https://towardsdatascience.com/how-to-use-news-articles-to-predict-btc-price-changes-c37e305a97f)
