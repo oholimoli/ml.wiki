@@ -57,6 +57,11 @@ https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equati
 - [Visualizing your model using TensorBoard](https://towardsdatascience.com/visualizing-your-model-using-tensorboard-796ebb73e98d)
 - [Hands-on TensorBoard](https://www.youtube.com/watch?v=eBbEDRsCmv4)
 - [Deploy Keras Model to web with Flask](https://youtu.be/f6Bf3gl4hWY)
+
+## Image Classification
+- [Fashion MNIST with Keras and Deep Learning](https://www.pyimagesearch.com/2019/02/11/fashion-mnist-with-keras-and-deep-learning/)
+- [Multi-label classification with Keras](https://www.pyimagesearch.com/2018/05/07/multi-label-classification-with-keras/)
+
 ## Embedded ML
 - community.arm.com/processors/b/blog/posts
   - [How to Achieve High-Accuracy Keyword Spotting on Cortex-M Processors](https://community.arm.com/processors/b/blog/posts/high-accuracy-keyword-spotting-on-cortex-m-processors?utm_source=keil_com)
