@@ -1,5 +1,8 @@
 # ML
 
+## Einsortieren
+- https://github.com/lexfridman/mit-deep-learning/blob/master/tutorial_gans/tutorial_gans.ipynb
+
 ## Python:
 - Winpython (Portable Python Version mit allen Packages, die man so braucht inkl. tensorflow)
 https://winpython.github.io/
