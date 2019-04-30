@@ -25,6 +25,8 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 - Semicolon
  - LSTM [Implementation](https://youtu.be/iMIWee_PXl8)
  - LSTM https://youtu.be/S0XFd0VMFss
+- Keras LSTM tutorial
+ - https://adventuresinmachinelearning.com/keras-lstm-tutorial/
 - GANs:
   - https://github.com/soumith/ganhacks
 - Python Beispiele:
