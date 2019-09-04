@@ -53,6 +53,8 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 https://towardsdatascience.com/paper-summary-neural-ordinary-differential-equations-37c4e52df128
 
+## One shot learning
+- https://machinelearningmastery.com/one-shot-learning-with-siamese-networks-contrastive-and-triplet-loss-for-face-recognition/
 - [Apple face ID triplet loss](https://youtu.be/mwTaISbA87A)
 
 ## Tensorflow
