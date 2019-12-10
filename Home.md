@@ -12,7 +12,7 @@ https://sourceforge.net/projects/winpython/files/WinPython_3.7/3.7.1.0/
 https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 ## ML Grundlagen
-- [Introduction to Machine Learning](https://developers.google.com/machine-learning/crash-course/ml-intro)
+- [Google: Introduction to Machine Learning](https://developers.google.com/machine-learning/crash-course/ml-intro)
 - [15 Statistical Hypothesis Tests in Python (Cheat Sheet)](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
 - [loss functions](https://youtu.be/IVVVjBSk9N0)
 
