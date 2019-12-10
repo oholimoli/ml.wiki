@@ -13,7 +13,9 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 
 ## ML Grundlagen
 - [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest)
-- [Google: Introduction to Machine Learning](https://developers.google.com/machine-learning/crash-course/ml-intro)
+- Google
+  - [Introduction to Machine Learning](https://developers.google.com/machine-learning/crash-course/ml-intro)
+  - [Quick start guide into experimenting with Seedbank and Colaboratory](https://research.google.com/seedbank/guide/tutorial)
 - [15 Statistical Hypothesis Tests in Python (Cheat Sheet)](https://machinelearningmastery.com/statistical-hypothesis-tests-in-python-cheat-sheet/)
 - [loss functions](https://youtu.be/IVVVjBSk9N0)
 
