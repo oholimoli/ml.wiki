@@ -50,6 +50,7 @@ https://www.youtube.com/watch?v=N4mEzFDjqtA
 - Bücher
   - http://www.deeplearningbook.org
   - Bishop [Pattern Recognition And Machine Learning - Springer  2006](http://users.isr.ist.utl.pt/~wurmd/Livros/school/Bishop%20-%20Pattern%20Recognition%20And%20Machine%20Learning%20-%20Springer%20%202006.pdf)
+  - [Ground Truth Data, Content, Metrics, and Analysis](https://link.springer.com/chapter/10.1007/978-1-4302-5930-5_7)
 - Uni-Kurse
   - http://rail.eecs.berkeley.edu/deeprlcourse/
 
